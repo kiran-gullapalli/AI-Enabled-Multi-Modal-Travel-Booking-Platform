@@ -132,12 +132,3 @@ Access the API documentation at:
 - Swagger UI: `http://localhost:8000/api/schema/swagger-ui/`
 - ReDoc: `http://localhost:8000/api/schema/redoc/`
 
-## Backend Team Members & Responsibilities
-
-| Name            | Responsibility                   |
-|-----------------|--------------------------------- |
-| Likith          | Auth, User and Agentic,ORM       |
-| Rohit Verma     | Services, Bookings Payments, Analytics, ORM |
-| Rithwin         | Github and Google Auth Support   |
-
-
